@@ -22,6 +22,7 @@ export function MillInfo({ queue = [] }) {
                     <div class="status-badge" style=${{ marginTop: '4px' }}>
                         <span class="status-dot"></span>
                         
+                        
                     </div>
                 </div>
             </div>

@@ -6,9 +6,9 @@ const html = htm.bind(React.createElement);
 
 // Grain Icons mapping
 const GRAIN_METADATA = {
-    'Wheat': { emoji: '🌾', color: '#F5E0B3', label: 'Wheat' },
+    'Coconut': { emoji: '🥥', color: '#F5E0B3', label: 'Coconut' },
     'Rice': { emoji: '🍚', color: '#FFFFFF', label: 'Rice' },
-    'Corn': { emoji: '🌽', color: '#FCD34D', label: 'Corn' },
+    'Wheat': { emoji: '🌾', color: '#FCD34D', label: 'Wheat' },
     'Oats': { emoji: '🥣', color: '#E2E8F0', label: 'Oats' },
     'Barley': { emoji: '🌾', color: '#E9D5FF', label: 'Barley' },
     'Spices': { emoji: '🌶️', color: '#F87171', label: 'Spices' },

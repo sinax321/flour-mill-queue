@@ -4,12 +4,12 @@ import { addCustomer } from '../database.js';
 
 const html = htm.bind(React.createElement);
 
-const GRAIN_TYPES = ['Wheat', 'Rice', 'Corn', 'Oats', 'Barley', 'Spices', 'Other'];
+const GRAIN_TYPES = ['', 'Rice', 'Corn', 'Oats', 'Barley', 'Spices', 'Other'];
 
 export function AddCustomer() {
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
-    const [grainType, setGrainType] = useState('Wheat');
+    const [grainType, setGrainType] = useState('');
     const [weight, setWeight] = useState('');
     const [notes, setNotes] = useState('');
     
@@ -47,7 +47,7 @@ export function AddCustomer() {
             // Reset inputs
             setName('');
             setPhone('');
-            setGrainType('Wheat');
+            setGrainType('');
             setWeight('');
             setNotes('');
 
@@ -162,7 +162,7 @@ export function AddCustomer() {
                                 onClick=${() => setGrainType(g)}
                                 key=${g}
                             >
-                                ${g === 'Wheat' && '🌾'}
+                                ${g === '' && '🌾'}
                                 ${g === 'Rice' && '🍚'}
                                 ${g === 'Corn' && '🌽'}
                                 ${g === 'Oats' && '🥣'}
